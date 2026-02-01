@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Himu ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    overflow:hidden;
+}
+
+/* Card */
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    width:300px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    z-index:2;
+}
+
+h1{
+    color:#ff4d6d;
+    font-size:22px;
+}
+
+p{
+    color:#555;
+    font-size:14px;
+    margin:8px 0;
+}
+
+/* Gift Image */
+.gift-img{
+    width:120px;
+    margin:10px auto;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+.btns{
+    margin-top:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+button{
+    padding:8px 16px;
+    border:none;
+    border-radius:20px;
+    font-size:14px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#no{
+    background:#ddd;
+    position:absolute;
+}
+
+/* Confetti */
+.confetti{
+    position:absolute;
+    width:8px;
+    height:8px;
+    background:red;
+    animation:fall 3s linear infinite;
+}
+
+@keyframes fall{
+    from{transform:translateY(-100vh);}
+    to{transform:translateY(100vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+    <h1>Hey Himu ❤️</h1>
+    <p>Will you be my Valentine? 💕</p>
+
+    <!-- Real Gift Image -->
+    <img class="gift-img" src="https://cdn-icons-png.flaticon.com/512/3468/3468377.png" alt="Gift">
+
+    <p>
+        Tumhari smile meri favorite hai 😊<br>
+        Tum ho toh
